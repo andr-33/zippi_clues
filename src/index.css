@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+  background-color: #FBFCF8;
+  /* White from palette */
+  color: #050605;
+  /* Black from palette */
+}
+
+@theme {
+  --color-primary: #1C7DD9;
+  --color-white: #FBFCF8;
+  --color-black: #050605;
+}
